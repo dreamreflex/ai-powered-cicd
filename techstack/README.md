@@ -17,8 +17,8 @@
 
 ## 3. 前端
 
-1. React系
-2. Vue系
+1. React系 AntDesignPro
+2. Vue系 Quasar / Vuetify
 3. 微信小程序（原生）
 
 ## 4. 构件
